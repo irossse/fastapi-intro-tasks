@@ -11,4 +11,7 @@ items = [
 
 # BEGIN (write your solution here)
 
+@app.get('/items')
+def list_items():
+    return items
 # END
